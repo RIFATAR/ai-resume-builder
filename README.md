@@ -3,10 +3,7 @@ Interactive resume/CV builder with live preview and PDF export. Built with React
 
 ## 📸 Preview
 
-![Resume Builder Preview](./Resume Builder Preview.png)
-
-> **Note:** Replace `Your_Name_Resume.pdf` with an actual screenshot image file (e.g., `preview.png`) for better display.
-
+![Resume Builder Preview](Resume%20Builder%20Preview.png)
 ## ✨ Features
 
 - **Live Preview**: See your resume update in real-time as you edit
